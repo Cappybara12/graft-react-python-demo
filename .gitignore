@@ -1,0 +1,7 @@
+node_modules
+logs
+backend/.graftcode
+backend/drafts
+backend/__pycache__
+gateway.log
+gateway.pid
